@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"
+        content="width=device-width,
+        initial-scale=1.0">
+        <title> Mi pagina Personal</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <header>
+            <h1>Bienvenido a mi pagina!</h1>
+            <p>Conoceme un poco mas</p>
+        </header>
+        <main>
+            <section class="tarjeta">
+                <div class="imagenesGenerales">
+                    <img src="mi imagen.jpg" alt="Imagen personal">
+                </div>
+                <div class="info">
+                    <h2>Gustavo Machuca</h2>
+                <p> construccion/Programacion/Aprendiz constante </p>
+                <button id="botonSaludo"> Haz click para saludar</button>
+                </div>
+            </section>
+
+            <section class="datos">
+                <h3>Sobre mi</h3>
+                <p> Soy un trabajador del rubro de la construccion que se esta formando como desarrollador full-stack. Me interesa combinar la practica con la tecnologia.</p>
+            </section>
+            <section class="contacto">
+                <h3>Contacto</h3>
+                <form id="formContacto">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+                    <label for="E-mail">correo electronico:</label>
+                    <input type="E-mail" id="E-mail" name="E-mail" placeholder="gmachuca349@gmail.com" required>
+
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea name="mensaje" rows="4" id="mensaje" placeholder="Escribe tu mensaje aqui" required></textarea>
+
+                    <button type="submit"> Enviar mensaje</button>
+                </form>
+            </section>
+        </main>
+        <footer>
+            <p>@ 2025 Gustavo Machuca\Proyecto personal</p>
+        </footer>
+    
+    <script type="module" src="/styles/nuevapagina/index.js"></script>
+    </body>
+</html>
